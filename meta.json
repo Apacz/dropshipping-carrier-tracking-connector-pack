@@ -1,0 +1,40 @@
+{
+  "channel": "apps",
+  "id": "dropshipping-carrier-tracking-connector-pack",
+  "key": "dropshipping-carrier-tracking-connector-pack",
+  "name": "dropshipping-carrier-tracking-connector-pack",
+  "title": "Dropshipping Carrier Tracking Connector Pack",
+  "version": "0.1.0",
+  "type": "connector-pack",
+  "entry": "manifest.json",
+  "description": "Certified sandbox connector pack for carrier webhook intake, shipment milestones, delivery exceptions, and return tracking evidence.",
+  "tags": [
+    "dropshipping",
+    "connector",
+    "carrier_tracking",
+    "sandbox-certified",
+    "human-review",
+    "no-live-credentials"
+  ],
+  "dependencies": [
+    "SCM",
+    "Store",
+    "Documents"
+  ],
+  "files": [
+    "manifest.json",
+    "meta.json",
+    "README.md",
+    "connectors/connector.json",
+    "connectors/certification.json"
+  ],
+  "certification": {
+    "status": "sandbox_certified",
+    "certifiedFor": [
+      "dropshipping-store-solution-pack"
+    ],
+    "mode": "sandbox_or_human_review_required",
+    "liveCredentialPolicy": "not_included",
+    "evidence": "connectors/certification.json"
+  }
+}
